@@ -1,0 +1,12 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply font-body text-charcoal bg-white antialiased}
+h1,h2,h3{@apply font-display tracking-tight}
+:focus-visible{outline:3px solid #10A36B;outline-offset:2px}
+.btn{@apply inline-flex items-center gap-2 rounded-full px-6 py-3 font-semibold transition-colors}
+.btn-p{@apply btn bg-emerald text-white hover:bg-forest}
+.btn-s{@apply btn border border-forest/30 text-forest hover:bg-mint}
+.wrap{@apply mx-auto max-w-6xl px-5}
+.sec{@apply py-20}
+@keyframes loop{to{transform:rotate(360deg)}}
+.loop{animation:loop 40s linear infinite;transform-origin:50% 50%}
+@media (prefers-reduced-motion:reduce){.loop{animation:none}}

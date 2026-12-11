@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://www.example.com/</loc></url>
+<url><loc>https://www.example.com/about</loc></url>
+<url><loc>https://www.example.com/services</loc></url>
+<url><loc>https://www.example.com/portfolio</loc></url>
+<url><loc>https://www.example.com/industries</loc></url>
+<url><loc>https://www.example.com/process</loc></url>
+<url><loc>https://www.example.com/contact</loc></url>
+<url><loc>https://www.example.com/services/web-development</loc></url>
+<url><loc>https://www.example.com/lp/web-development</loc></url>
+<url><loc>https://www.example.com/services/software-development</loc></url>
+<url><loc>https://www.example.com/lp/software-development</loc></url>
+<url><loc>https://www.example.com/services/ai-video-production</loc></url>
+<url><loc>https://www.example.com/lp/ai-video-production</loc></url>
+<url><loc>https://www.example.com/services/creative-design-branding</loc></url>
+<url><loc>https://www.example.com/lp/creative-design-branding</loc></url>
+<url><loc>https://www.example.com/services/digital-marketing</loc></url>
+<url><loc>https://www.example.com/lp/digital-marketing</loc></url>
+<url><loc>https://www.example.com/services/awareness-campaigns</loc></url>
+<url><loc>https://www.example.com/lp/awareness-campaigns</loc></url>
+</urlset>
